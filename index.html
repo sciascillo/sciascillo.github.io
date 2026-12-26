@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>sciascillo — giochi e strumenti dal browser</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
 <meta name="description" content="I progetti di sciascillo: Bari Survivors, Cozze Slug, IMVU-Live-Music, IMVU-Room-Bot, il Misuratore di divergenza e il Muse Avatar Database. Pointless experimental GitHub.">
 <meta property="og:title" content="sciascillo — giochi e strumenti dal browser">
 <meta property="og:description" content="Bari Survivors, Cozze Slug, IMVU-Live-Music e altro: clicca e gioca, senza installare niente.">
@@ -85,7 +87,8 @@
   .b-imvu{background:linear-gradient(135deg,#6d28d9,#ec4899 60%,#f59e0b)}
   .b-misura{background:linear-gradient(135deg,#111827,#334155 55%,#0ea5e9)}
   .b-bot{background:linear-gradient(135deg,#134e4a,#0f766e 45%,#db2777)}
-  .b-avatar{background:linear-gradient(135deg,#1f2937,#0f766e 50%,#db2777)}
+  .b-avatar{background:#070b14;padding:0;overflow:hidden}
+  .b-avatar img{width:100%;height:100%;object-fit:cover;display:block}
   .card-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
   .card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
   .card h3{font-size:1.32rem}
@@ -242,7 +245,7 @@
 
 
     <article class="card">
-      <div class="banner b-avatar" aria-hidden="true">🗄️</div>
+      <div class="banner b-avatar"><img src="assets/logo-mdb.png" alt="MDB — muse.ai avatar database"></div>
       <div class="card-body">
         <div class="card-top">
           <h3>Muse Avatar Database</h3>
