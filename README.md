@@ -7,8 +7,9 @@ Homepage personale di [sciascillo](https://github.com/sciascillo): giochi e stru
 ## Progetti / Projects
 
 - 🥐 **[Bari Survivors](https://sciascillo.github.io/bari-survivors/)** — roguelike arcade ambientato a Bari la mattina della Vigilia.
-- 🦪 **[Cozze Slug](https://sciascillo.github.io/cozze-slug/)** — run-and-gun barese in pre-alfa: giocabile, ma con troppi bug.
-- 🎵 **[IMVU-Live-Music](https://sciascillo.github.io/IMVU-Live-Music/)** — console gratuita per la musica nelle stanze IMVU.
+- 🦪 **[Cozze Slug](https://sciascillo.github.io/cozze-slug/)** — run-and-gun barese in pre-alfa: giocabile, con meno bug della v0.3.
+- 🎵 **[IMVU-Live-Music](https://sciascillo.github.io/IMVU-Live-Music/)** — console gratuita per la musica nelle stanze IMVU (in pausa).
+- 💊 **[IMVU-Room-Bot](https://github.com/sciascillo/IMVU-Room-Bot)** — TaeRoomBot: musica, moderazione chat e presenza in stanza IMVU (prototipo in pausa).
 - 🌀 **[Misuratore di divergenza](https://sciascillo.github.io/Misuratore-di-divergenza-/)** — in stile Steins;Gate, con Amadeus.
 
 La homepage è in italiano e inglese (pulsante EN/IT in alto a destra).
