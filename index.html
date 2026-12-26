@@ -88,7 +88,8 @@
   .b-misura{background:linear-gradient(135deg,#111827,#334155 55%,#0ea5e9)}
   .b-bot{background:linear-gradient(135deg,#134e4a,#0f766e 45%,#db2777)}
   .b-avatar{background:#070b14;padding:0;overflow:hidden}
-  .b-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .b-avatar img{width:100%;height:100%;object-fit:contain;display:block}
+  .b-avatar::after{display:none}
   .card-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
   .card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
   .card h3{font-size:1.32rem}
