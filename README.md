@@ -11,6 +11,7 @@ Homepage personale di [sciascillo](https://github.com/sciascillo): giochi e stru
 - 🎵 **[IMVU-Live-Music](https://sciascillo.github.io/IMVU-Live-Music/)** — console gratuita per la musica nelle stanze IMVU (in pausa).
 - 💊 **[IMVU-Room-Bot](https://github.com/sciascillo/IMVU-Room-Bot)** — TaeRoomBot: musica, moderazione chat e presenza in stanza IMVU (prototipo in pausa).
 - 🌀 **[Misuratore di divergenza](https://sciascillo.github.io/Misuratore-di-divergenza-/)** — in stile Steins;Gate, con Amadeus.
+- 🗄️ **[Muse Avatar Database](https://sciascillo.github.io/muse-avatar-database/)** — database di avatar per Muse (muse.ai): immagine, animazioni e script di carattere scaricabili. Prima scheda: Tae.
 
 La homepage è in italiano e inglese (pulsante EN/IT in alto a destra).
 The homepage is in Italian and English (EN/IT button, top right).
