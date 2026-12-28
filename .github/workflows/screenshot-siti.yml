@@ -22,6 +22,7 @@ jobs:
             ['https://sciascillo.github.io/cozze-slug/', 'assets/screenshot-cozze-slug.jpg', 6000],
             ['https://sciascillo.github.io/muse-avatar-database/', 'assets/screenshot-muse-avatar-database.jpg', 6000],
             ['https://sciascillo.github.io/Misuratore-di-divergenza-/', 'assets/screenshot-misuratore.jpg', 6000],
+            ['https://sciascillo.github.io/muse-token-widget/', 'assets/screenshot-muse-token-widget.jpg', 6000],
             ['https://sciascillo.github.io/IMVU-Live-Music/', 'assets/screenshot-imvu-live-music.jpg', 6000],
           ];
           const browser = await puppeteer.launch({
@@ -48,7 +49,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/screenshot-akiba-brawlers.jpg assets/screenshot-bari-survivors.jpg assets/screenshot-cozze-slug.jpg assets/screenshot-muse-avatar-database.jpg assets/screenshot-misuratore.jpg assets/screenshot-imvu-live-music.jpg
+          git add assets/screenshot-akiba-brawlers.jpg assets/screenshot-bari-survivors.jpg assets/screenshot-cozze-slug.jpg assets/screenshot-muse-avatar-database.jpg assets/screenshot-misuratore.jpg assets/screenshot-imvu-live-music.jpg assets/screenshot-muse-token-widget.jpg
           if git diff --cached --quiet; then
             echo 'Nessuna modifica agli screenshot.'
           else
