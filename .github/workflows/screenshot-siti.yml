@@ -1,0 +1,55 @@
+name: Screenshot siti
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  screenshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cattura screenshot dei siti
+        run: |
+          npm install --no-save puppeteer-core
+          cat > cattura.mjs <<'EOF'
+          import puppeteer from 'puppeteer-core';
+          const siti = [
+            ['https://sciascillo.github.io/akiba-brawlers/', 'assets/screenshot-akiba-brawlers.jpg', 14000],
+            ['https://sciascillo.github.io/bari-survivors/', 'assets/screenshot-bari-survivors.jpg', 6000],
+            ['https://sciascillo.github.io/cozze-slug/', 'assets/screenshot-cozze-slug.jpg', 6000],
+            ['https://sciascillo.github.io/muse-avatar-database/', 'assets/screenshot-muse-avatar-database.jpg', 6000],
+            ['https://sciascillo.github.io/Misuratore-di-divergenza-/', 'assets/screenshot-misuratore.jpg', 6000],
+            ['https://sciascillo.github.io/IMVU-Live-Music/', 'assets/screenshot-imvu-live-music.jpg', 6000],
+          ];
+          const browser = await puppeteer.launch({
+            executablePath: '/usr/bin/google-chrome',
+            headless: 'new',
+            args: ['--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--autoplay-policy=no-user-gesture-required'],
+          });
+          for (const [url, file, attesa] of siti) {
+            const page = await browser.newPage();
+            await page.setViewport({ width: 1280, height: 800 });
+            await page.goto(url, { waitUntil: 'load', timeout: 60000 });
+            await new Promise(r => setTimeout(r, attesa));
+            await page.screenshot({ path: file, type: 'jpeg', quality: 85 });
+            console.log('Catturato', file);
+            await page.close();
+          }
+          await browser.close();
+          EOF
+          node cattura.mjs
+          ls -l assets/screenshot-*.jpg
+      - name: Commit e push degli screenshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/screenshot-akiba-brawlers.jpg assets/screenshot-bari-survivors.jpg assets/screenshot-cozze-slug.jpg assets/screenshot-muse-avatar-database.jpg assets/screenshot-misuratore.jpg assets/screenshot-imvu-live-music.jpg
+          if git diff --cached --quiet; then
+            echo 'Nessuna modifica agli screenshot.'
+          else
+            git commit -m 'Screenshot siti per anteprima laterale homepage'
+            git push
+          fi
