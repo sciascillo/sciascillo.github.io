@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sciascillo — giochi e strumenti dal browser</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta name="description" content="I progetti di sciascillo: Bari Survivors, Cozze Slug, Akiba Brawlers, IMVU-Live-Music, IMVU-Room-Bot, il Misuratore di divergenza, il Muse Avatar Database e AiSlop Game Studios. Pointless experimental GitHub.">
+<meta property="og:title" content="sciascillo — giochi e strumenti dal browser">
+<meta property="og:description" content="Bari Survivors, Cozze Slug, IMVU-Live-Music e altro: clicca e gioca, senza installare niente.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sciascillo.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A6%AA%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0d0f1a; --bg2:#141830; --card:#191d38; --card-edge:#2a2f57;
+    --text:#f2f0e9; --muted:#a9acc4; --accent:#ffb340; --accent2:#ff5d73;
+    --teal:#37d6c2; --violet:#9b7bff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(155,123,255,.25), transparent 60%),
+      radial-gradient(800px 500px at -10% 20%, rgba(55,214,194,.16), transparent 60%),
+      radial-gradient(700px 600px at 50% 115%, rgba(255,93,115,.14), transparent 60%),
+      linear-gradient(180deg,var(--bg),var(--bg2));
+    color:var(--text); min-height:100vh; line-height:1.55;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+  header{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:22px 0;gap:16px;flex-wrap:wrap;
+  }
+  .brand{font-weight:800;letter-spacing:.04em;font-size:1.05rem}
+  .brand span{color:var(--accent)}
+  .head-actions{display:flex;gap:10px;align-items:center}
+  .ghost-btn{
+    color:var(--text);text-decoration:none;border:1px solid var(--card-edge);
+    padding:8px 16px;border-radius:999px;font-size:.92rem;background:rgba(255,255,255,.03);
+    cursor:pointer;font-family:inherit;transition:border-color .2s,background .2s;
+  }
+  .ghost-btn:hover{border-color:var(--accent);background:rgba(255,179,64,.08)}
+  .hero{text-align:center;padding:56px 0 14px}
+  .eyebrow{
+    text-transform:uppercase;letter-spacing:.32em;font-size:.78rem;color:var(--teal);
+    font-weight:700;margin-bottom:18px;
+  }
+  h1{
+    font-size:clamp(3rem,10vw,6.2rem);line-height:1;font-weight:900;letter-spacing:-.02em;
+    background:linear-gradient(92deg,#fff 10%,var(--accent) 55%,var(--accent2) 95%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p{max-width:620px;margin:22px auto 0;color:var(--muted);font-size:1.14rem}
+  .stats{
+    display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:34px;
+  }
+  .stat{
+    border:1px solid var(--card-edge);border-radius:14px;padding:12px 22px;
+    background:rgba(255,255,255,.03);text-align:center;min-width:132px;
+  }
+  .stat b{display:block;font-size:1.45rem;color:var(--accent)}
+  .stat small{color:var(--muted);text-transform:uppercase;letter-spacing:.14em;font-size:.68rem}
+  h2{font-size:1.6rem;margin:64px 0 6px}
+  .section-sub{color:var(--muted);margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+    border:1px solid var(--card-edge);border-radius:20px;overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+  }
+  .card:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 18px 44px rgba(0,0,0,.45)}
+  .banner{
+    height:132px;display:flex;align-items:center;justify-content:center;
+    font-size:4.2rem;position:relative;overflow:hidden;
+  }
+  .banner::after{
+    content:"";position:absolute;inset:0;
+    background:repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 2px,transparent 2px 5px);
+    pointer-events:none;
+  }
+  .b-bari{background:linear-gradient(135deg,#ff8a3d,#ff5d73 60%,#8e2de2)}
+  .b-cozze{background:linear-gradient(135deg,#0f766e,#37d6c2 55%,#1d4ed8)}
+  .b-imvu{background:linear-gradient(135deg,#6d28d9,#ec4899 60%,#f59e0b)}
+  .b-misura{background:linear-gradient(135deg,#111827,#334155 55%,#0ea5e9)}
+  .b-bot{background:linear-gradient(135deg,#134e4a,#0f766e 45%,#db2777)}
+  .banner{padding:0;background:#0b1120}
+  .banner img{width:100%;height:100%;object-fit:cover;display:block}
+  .banner::after{display:none}
+  .b-avatar{background:#070b14;padding:0;overflow:hidden}
+  .b-avatar img{width:100%;height:100%;object-fit:contain;display:block}
+  .b-avatar::after{display:none}
+  .card-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+  .card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+  .card h3{font-size:1.32rem}
+  .badge{
+    font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;
+    padding:4px 10px;border-radius:999px;white-space:nowrap;
+    background:rgba(55,214,194,.14);color:var(--teal);border:1px solid rgba(55,214,194,.4);
+  }
+  .badge.warn{background:rgba(255,179,64,.13);color:var(--accent);border-color:rgba(255,179,64,.45)}
+  .badge.tool{background:rgba(155,123,255,.14);color:var(--violet);border-color:rgba(155,123,255,.45)}
+  .badge.exp{background:rgba(14,165,233,.13);color:#38bdf8;border-color:rgba(14,165,233,.45)}
+  .card p{color:var(--muted);flex:1}
+  .card-actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+  .play{
+    background:linear-gradient(92deg,var(--accent),var(--accent2));color:#1a1206;
+    font-weight:800;text-decoration:none;padding:11px 22px;border-radius:999px;
+    transition:filter .2s,transform .2s;
+  }
+  .play:hover{filter:brightness(1.1);transform:translateY(-1px)}
+  .repo{
+    color:var(--text);text-decoration:none;border:1px solid var(--card-edge);
+    padding:11px 20px;border-radius:999px;transition:border-color .2s;
+  }
+  .repo:hover{border-color:var(--teal)}
+  footer{
+    margin-top:72px;padding-top:28px;border-top:1px solid var(--card-edge);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--muted);
+    font-size:.95rem;
+  }
+  footer a{color:var(--accent);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  @media (max-width:560px){
+    .hero{padding-top:34px}
+    .stat{min-width:104px;padding:10px 14px}
+    footer{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">sciascillo<span>.</span>github<span>.</span>io</div>
+    <div class="head-actions">
+      <button class="ghost-btn" id="langToggle" type="button" aria-label="Switch language / Cambia lingua">EN</button>
+      <a class="ghost-btn" href="https://github.com/sciascillo">GitHub</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow" style="text-transform:none;letter-spacing:.22em" data-it="Pointless experimental GitHub" data-en="Pointless experimental GitHub">Pointless experimental GitHub</div>
+    <h1>sciascillo</h1>
+    <p data-it="Progetti totalmente inutili e poco intuitivi che funzionano quando vogliono loro. è il mio passatempo, nulla di troppo serio"
+       data-en="Totally useless, unintuitive projects that work whenever they feel like it. It's my hobby, nothing too serious.">
+       Progetti totalmente inutili e poco intuitivi che funzionano quando vogliono loro. è il mio passatempo, nulla di troppo serio</p>
+    <div class="stats">
+      <div class="stat"><b>8</b><small data-it="Progetti" data-en="Projects">Progetti</small></div>
+      <div class="stat"><b>100%</b><small data-it="Browser" data-en="Browser">Browser</small></div>
+      <div class="stat"><b>0</b><small data-it="Installazioni" data-en="Installs">Installazioni</small></div>
+    </div>
+  </section>
+
+  <h2 data-it="I progetti" data-en="The projects">I progetti</h2>
+  <p class="section-sub" data-it="Dal caos della Vigilia a Bari ai neon di Akihabara, fino alle stanze IMVU: tutto gratis, tutto online."
+     data-en="From Christmas Eve chaos in Bari to the neon of Akihabara and IMVU rooms: all free, all online.">
+     Dal caos della Vigilia a Bari ai neon di Akihabara, fino alle stanze IMVU: tutto gratis, tutto online.</p>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="banner"><img src="assets/project-akiba-brawlers-v2.jpg" alt="Akiba Brawlers — picchiaduro 2D tra Akihabara e Odaiba"></div>
+      <div class="card-body">
+        <div class="card-top">
+          <h3>Akiba Brawlers</h3>
+          <span class="badge" data-it="Giocabile" data-en="Playable">Giocabile</span>
+        </div>
+        <p data-it="Picchiaduro 2D con 5 lottatori e 7 stage tra Tokyo e Osaka, da Akihabara a Odaiba col Gundam che si trasforma. Arcade, VS CPU, 2 giocatori e CPU VS CPU, anche con controller."
+           data-en="A 2D fighting game with 5 fighters and 7 stages across Tokyo and Osaka, from Akihabara to Odaiba and its transforming Gundam. Arcade, VS CPU, 2 players and CPU VS CPU, gamepad supported.">
+           Picchiaduro 2D con 5 lottatori e 7 stage tra Tokyo e Osaka, da Akihabara a Odaiba col Gundam che si trasforma. Arcade, VS CPU, 2 giocatori e CPU VS CPU, anche con controller.</p>
+        <div class="card-actions">
+          <a class="play" href="https://sciascillo.github.io/akiba-brawlers/" data-it="▶ Gioca ora" data-en="▶ Play now">▶ Gioca ora</a>
+          <a class="repo" href="https://github.com/sciascillo/akiba-brawlers" data-it="Codice" data-en="Code">Codice</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="banner"><img src="assets/project-bari-survivors.jpg" alt="Bari Survivors — schermata del gioco"></div>
+      <div class="card-body">
+        <div class="card-top">
+          <h3>Bari Survivors</h3>
+          <span class="badge warn" data-it="Pre-alfa · Giocabile con bug" data-en="Pre-alpha · Playable with bugs">Pre-alfa · Giocabile con bug</span>
+        </div>
+        <p data-it="Roguelike arcade ambientato a Bari la mattina della Vigilia: attraversa la città, raccogli panzerotti, spara olive e sopravvivi alla folla. E alla Ma' Dama."
+           data-en="An arcade roguelike set in Bari on Christmas Eve morning: cross the city, collect panzerotti, shoot olives and survive the crowd. And the Ma' Dama.">
+           Roguelike arcade ambientato a Bari la mattina della Vigilia: attraversa la città, raccogli panzerotti, spara olive e sopravvivi alla folla. E alla Ma' Dama.</p>
+        <div class="card-actions">
+          <a class="play" href="https://sciascillo.github.io/bari-survivors/" data-it="▶ Gioca ora" data-en="▶ Play now">▶ Gioca ora</a>
+          <a class="repo" href="https://github.com/sciascillo/bari-survivors" data-it="Codice" data-en="Code">Codice</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="banner"><img src="assets/project-cozze-slug-v2.jpg" alt="Cozze Slug — logo ufficiale"></div>
+      <div class="card-body">
+        <div class="card-top">
+          <h3>Cozze Slug</h3>
+          <span class="badge warn" data-it="Pre-alfa · Giocabile con bug" data-en="Pre-alpha · Playable with bugs">Pre-alfa · Giocabile con bug</span>
+        </div>
+        <p data-it="Run-and-gun barese in stile arcade: Lou, controllori, cozze e la Gru del Porto. Pre-alfa onesta: giocabile, con meno bug della v0.3."
+           data-en="An arcade-style run-and-gun from Bari: Lou, ticket inspectors, mussels and the Port Crane. Honest pre-alpha: playable, with fewer bugs than v0.3.">
+           Run-and-gun barese in stile arcade: Lou, controllori, cozze e la Gru del Porto. Pre-alfa onesta: giocabile, con meno bug della v0.3.</p>
+        <div class="card-actions">
+          <a class="play" href="https://sciascillo.github.io/cozze-slug/" data-it="▶ Gioca ora" data-en="▶ Play now">▶ Gioca ora</a>
+          <a class="repo" href="https://github.com/sciascillo/cozze-slug" data-it="Codice" data-en="Code">Codice</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="banner"><img src="assets/project-aislop-game-studios-v2.jpg" alt="AiSlop Game Studios — logo dello studio"></div>
+      <div class="card-body">
+        <div class="card-top">
+          <h3>AiSlop Game Studios</h3>
+          <span class="badge" data-it="Studio" data-en="Studio">Studio</span>
+        </div>
+        <p data-it="Lo studio dietro i giochi: Bari Survivors, Cozze Slug, Akiba Brawlers e gli altri esperimenti. Giochi fatti con l'AI, senza vergogna e senza installazioni."
+           data-en="The studio behind the games: Bari Survivors, Cozze Slug, Akiba Brawlers and the other experiments. Games made with AI, shamelessly and with no installs.">
+           Lo studio dietro i giochi: Bari Survivors, Cozze Slug, Akiba Brawlers e gli altri esperimenti. Giochi fatti con l'AI, senza vergogna e senza installazioni.</p>
+        <div class="card-actions">
+          <a class="play" href="https://sciascillo.github.io/aislop-game-studios/" data-it="▶ Visita lo studio" data-en="▶ Visit the studio">▶ Visita lo studio</a>
+          <a class="repo" href="https://github.com/sciascillo/aislop-game-studios" data-it="Codice" data-en="Code">Codice</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="banner b-avatar"><img src="assets/project-muse-avatar-database.jpg" alt="MDB"></div>
+      <div class="card-body">
+        <div class="card-top">
+          <h3>Muse Avatar Database</h3>
+          <span class="badge" data-it="Database" data-en="Database">Database</span>
+        </div>
+        <p data-it="Database di avatar per Muse (muse.ai): immagine, animazioni e script di carattere scaricabili, con homepage galleria e ricerca. Prima scheda: Tae."
+           data-en="An avatar database for Muse (muse.ai): downloadable image, animations and character scripts, with a gallery homepage and search. First entry: Tae.">
+           Database di avatar per Muse (muse.ai): immagine, animazioni e script di carattere scaricabili, con homepage galleria e ricerca. Prima scheda: Tae.</p>
+        <div class="card-actions">
+          <a class="play" href="https://sciascillo.github.io/muse-avatar-database/" data-it="▶ Apri il database" data-en="▶ Open the database">▶ Apri il database</a>
+          <a class="repo" href="https://github.com/sciascillo/muse-avatar-database" data-it="Codice" data-en="Code">Codice</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="banner"><img src="assets/project-misuratore.jpg" alt="Misuratore di divergenza — lettura 1.048596"></div>
+      <div class="card-body">
+        <div class="card-top">
+          <h3 data-it="Misuratore di divergenza" data-en="Divergence Meter">Misuratore di divergenza</h3>
+          <span class="badge exp" data-it="Esperimento" data-en="Experiment">Esperimento</span>
+        </div>
+        <p data-it="Misuratore di divergenza in stile Steins;Gate, con Amadeus. Per chi vuole sapere in quale linea temporale si trova."
+           data-en="A Steins;Gate-style divergence meter, with Amadeus. For anyone who wants to know which world line they are on.">
+           Misuratore di divergenza in stile Steins;Gate, con Amadeus. Per chi vuole sapere in quale linea temporale si trova.</p>
+        <div class="card-actions">
+          <a class="play" href="https://sciascillo.github.io/Misuratore-di-divergenza-/" data-it="▶ Prova ora" data-en="▶ Try it">▶ Prova ora</a>
+          <a class="repo" href="https://github.com/sciascillo/Misuratore-di-divergenza-" data-it="Codice" data-en="Code">Codice</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="banner"><img src="assets/project-imvu-live-music.jpg" alt="IMVU Live Music — console musicale"></div>
+      <div class="card-body">
+        <div class="card-top">
+          <h3>IMVU-Live-Music</h3>
+          <span class="badge warn" data-it="In pausa" data-en="On hold">In pausa</span>
+        </div>
+        <p data-it="Console gratuita per portare la musica nelle stanze IMVU: coda YouTube, playlist Spotify di riferimento e script Lua con comandi in chat. Messa da parte per ora."
+           data-en="A free console to bring music into IMVU rooms: YouTube queue, Spotify playlists as reference and a Lua script with chat commands. On hold for now.">
+           Console gratuita per portare la musica nelle stanze IMVU: coda YouTube, playlist Spotify di riferimento e script Lua con comandi in chat. Messa da parte per ora.</p>
+        <div class="card-actions">
+          <a class="play" href="https://sciascillo.github.io/IMVU-Live-Music/" data-it="▶ Apri la console" data-en="▶ Open the console">▶ Apri la console</a>
+          <a class="repo" href="https://github.com/sciascillo/IMVU-Live-Music" data-it="Codice" data-en="Code">Codice</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="banner"><img src="assets/project-imvu-room-bot-v2.jpg" alt="IMVU Room Bot — comandi chat"></div>
+      <div class="card-body">
+        <div class="card-top">
+          <h3>IMVU-Room-Bot</h3>
+          <span class="badge warn" data-it="In pausa" data-en="On hold">In pausa</span>
+        </div>
+        <p data-it="TaeRoomBot per IMVU: bot di stanza per musica, moderazione della chat e presenza in room. Prototipo in pausa, non ancora provato in stanza."
+           data-en="TaeRoomBot for IMVU: a room bot for music, chat moderation and room presence. Prototype on hold, not yet tested in a room.">
+           TaeRoomBot per IMVU: bot di stanza per musica, moderazione della chat e presenza in room. Prototipo in pausa, non ancora provato in stanza.</p>
+        <div class="card-actions">
+          <a class="play" href="https://github.com/sciascillo/IMVU-Room-Bot" data-it="▶ Vedi il progetto" data-en="▶ View project">▶ Vedi il progetto</a>
+          <a class="repo" href="https://it.imvu.com/next/av/TaeRoomBot/" data-it="Profilo bot" data-en="Bot profile">Profilo bot</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <footer>
+    <span data-it="Fatto a Bari, con troppa caffeina e poche ore di sonno."
+          data-en="Made in Bari, with too much caffeine and too little sleep.">
+          Fatto a Bari, con troppa caffeina e poche ore di sonno.</span>
+    <span><a href="https://github.com/sciascillo" data-it="Tutti i progetti su GitHub →" data-en="All projects on GitHub →">Tutti i progetti su GitHub →</a></span>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var TITLES = {
+    it: "sciascillo — giochi e strumenti dal browser",
+    en: "sciascillo — games and tools in your browser"
+  };
+  var btn = document.getElementById("langToggle");
+  function setLang(lang){
+    document.documentElement.lang = lang;
+    document.title = TITLES[lang];
+    document.querySelectorAll("[data-it]").forEach(function(el){
+      el.textContent = el.getAttribute("data-" + lang);
+    });
+    btn.textContent = (lang === "it") ? "EN" : "IT";
+    try { localStorage.setItem("sciascillo-lang", lang); } catch(e){}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem("sciascillo-lang"); } catch(e){}
+  if (saved === "en" || saved === "it") setLang(saved);
+  btn.addEventListener("click", function(){
+    setLang(document.documentElement.lang === "it" ? "en" : "it");
+  });
+})();
+</script>
+</body>
+</html>
