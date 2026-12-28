@@ -989,7 +989,7 @@
 
       <div class="stats-grid">
         <div class="stat-box">
-          <div class="stat-value">8</div>
+          <div class="stat-value">9</div>
           <div class="stat-label" data-i18n="statProjects">PROGETTI</div>
         </div>
         <div class="stat-box">
@@ -1166,6 +1166,24 @@
           isNixie: false
         },
         {
+          id: '09',
+          category: 'tools',
+          badgeClass: 'badge-exp',
+          title: { it: 'Muse Token Widget', en: 'Muse Token Widget' },
+          catLabel: { it: 'Tool & Bot · Widget Muse', en: 'Tools & Bots · Muse Widget' },
+          status: { it: 'Strumento', en: 'Tool' },
+          desc: {
+            it: 'Widget per controllare la percentuale di utilizzo dei token gratuiti del tuo Muse: barra animata, percentuale rimasta e conto alla rovescia al reset. Installabile nel proprio Muse con un click.',
+            en: 'Widget to check your Muse free-token usage percentage: animated bar, remaining percentage and reset countdown. Installable into your own Muse with one click.'
+          },
+          tags: ['Muse', 'Token', 'Widget'],
+          primaryLabel: { it: 'Installa il widget', en: 'Install the widget' },
+          primaryUrl: 'https://sciascillo.github.io/muse-token-widget/',
+          secondaryLabel: { it: 'Codice', en: 'Code' },
+          secondaryUrl: 'https://github.com/sciascillo/muse-token-widget',
+          isNixie: false
+        },
+        {
           id: '04',
           category: 'tools',
           badgeClass: 'badge-paused',
@@ -1308,7 +1326,8 @@
           '05': 'project-imvu-room-bot-v2.jpg',
           '06': 'project-misuratore.jpg',
           '07': 'project-muse-avatar-database.jpg',
-          '08': 'project-aislop-game-studios-v2.jpg'
+          '08': 'project-aislop-game-studios-v2.jpg',
+          '09': 'project-muse-token-widget.jpg'
         };
         var file = BANNERS[project.id];
         if (!file) return '';
@@ -1319,7 +1338,8 @@
             '03': 'screenshot-akiba-brawlers.jpg',
             '04': 'screenshot-imvu-live-music.jpg',
             '06': 'screenshot-misuratore.jpg',
-            '07': 'screenshot-muse-avatar-database.jpg'
+            '07': 'screenshot-muse-avatar-database.jpg',
+            '09': 'screenshot-muse-token-widget.jpg'
           };
           if (SHOTS[project.id]) {
             return '<img class="ref-banner-img" src="assets/' + SHOTS[project.id] + '" alt="' + project.title[currentLang] + '" loading="lazy" onerror="this.onerror=null;this.src=\'assets/' + file + '\'">';

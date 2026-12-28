@@ -12,6 +12,7 @@ Homepage personale di [sciascillo](https://github.com/sciascillo): giochi e stru
 - 🧠 **[AiSlop Game Studios](https://sciascillo.github.io/aislop-game-studios/)** — lo studio dietro i giochi: Bari Survivors, Cozze Slug, Akiba Brawlers e gli altri esperimenti fatti con l'AI.
 - <img src="assets/logo-mdb.png" alt="MDB" width="54"> **[Muse Avatar Database](https://sciascillo.github.io/muse-avatar-database/)** — database di avatar per Muse (muse.ai): immagine, animazioni e script di carattere scaricabili. Prima scheda: Tae.
 - 🌀 **[Misuratore di divergenza](https://sciascillo.github.io/Misuratore-di-divergenza-/)** — in stile Steins;Gate, con Amadeus.
+- 💊 **[Muse Token Widget](https://sciascillo.github.io/muse-token-widget/)** — percentuale di utilizzo dei token gratuiti di Muse, installabile nel proprio Muse con un click.
 - 🎵 **[IMVU-Live-Music](https://sciascillo.github.io/IMVU-Live-Music/)** — console gratuita per la musica nelle stanze IMVU (in pausa).
 - 💊 **[IMVU-Room-Bot](https://github.com/sciascillo/IMVU-Room-Bot)** — TaeRoomBot: musica, moderazione chat e presenza in stanza IMVU (prototipo in pausa).
 
