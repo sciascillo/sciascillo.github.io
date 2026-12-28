@@ -989,7 +989,7 @@
 
       <div class="stats-grid">
         <div class="stat-box">
-          <div class="stat-value">9</div>
+          <div class="stat-value">10</div>
           <div class="stat-label" data-i18n="statProjects">PROGETTI</div>
         </div>
         <div class="stat-box">
@@ -1073,6 +1073,24 @@
           primaryUrl: 'https://sciascillo.github.io/akiba-brawlers/',
           secondaryLabel: { it: 'Codice', en: 'Code' },
           secondaryUrl: 'https://github.com/sciascillo/akiba-brawlers',
+          isNixie: false
+        },
+        {
+          id: '10',
+          category: 'games',
+          badgeClass: 'badge-paused',
+          title: { it: 'Akiba Brawlers Alpha', en: 'Akiba Brawlers Alpha' },
+          catLabel: { it: 'Picchiaduro 2D · Phaser 3', en: '2D Fighter · Phaser 3' },
+          status: { it: 'Non giocabile - Pre-Alpha', en: 'Not playable - Pre-Alpha' },
+          desc: {
+            it: 'La versione Alpha di Akiba Brawlers in Phaser 3, in lavorazione: stage Akihabara in video 3D e HUD nuovo. Per ora non giocabile.',
+            en: 'The Alpha version of Akiba Brawlers in Phaser 3, work in progress: 3D video Akihabara stage and new HUD. Not playable yet.'
+          },
+          tags: ['Phaser 3', 'Picchiaduro', 'Pre-Alpha'],
+          primaryLabel: { it: 'Vedi il progetto', en: 'View project' },
+          primaryUrl: 'https://sciascillo.github.io/akiba-brawlers-alpha/',
+          secondaryLabel: { it: 'Codice', en: 'Code' },
+          secondaryUrl: 'https://github.com/sciascillo/akiba-brawlers-alpha',
           isNixie: false
         },
         {
@@ -1327,7 +1345,8 @@
           '06': 'project-misuratore.jpg',
           '07': 'project-muse-avatar-database.jpg',
           '08': 'project-aislop-game-studios-v2.jpg',
-          '09': 'project-muse-token-widget.jpg'
+          '09': 'project-muse-token-widget.jpg',
+          '10': 'project-akiba-brawlers-alpha.jpg'
         };
         var file = BANNERS[project.id];
         if (!file) return '';
@@ -1339,7 +1358,8 @@
             '04': 'screenshot-imvu-live-music.jpg',
             '06': 'screenshot-misuratore.jpg',
             '07': 'screenshot-muse-avatar-database.jpg',
-            '09': 'screenshot-muse-token-widget.jpg'
+            '09': 'screenshot-muse-token-widget.jpg',
+            '10': 'screenshot-akiba-brawlers-alpha.jpg'
           };
           if (SHOTS[project.id]) {
             return '<img class="ref-banner-img" src="assets/' + SHOTS[project.id] + '" alt="' + project.title[currentLang] + '" loading="lazy" onerror="this.onerror=null;this.src=\'assets/' + file + '\'">';

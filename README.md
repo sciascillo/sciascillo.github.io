@@ -7,6 +7,7 @@ Homepage personale di [sciascillo](https://github.com/sciascillo): giochi e stru
 ## Progetti / Projects
 
 - 🥊 **[Akiba Brawlers](https://sciascillo.github.io/akiba-brawlers/)** — picchiaduro 2D con 5 lottatori e 7 stage tra Tokyo e Osaka: Arcade, VS CPU, 2 giocatori e CPU VS CPU, anche con controller.
+- 🥊 **[Akiba Brawlers Alpha](https://sciascillo.github.io/akiba-brawlers-alpha/)** — versione Alpha in Phaser 3, non giocabile - Pre-Alpha.
 - 🥐 **[Bari Survivors](https://sciascillo.github.io/bari-survivors/)** — roguelike arcade ambientato a Bari la mattina della Vigilia.
 - 🦪 **[Cozze Slug](https://sciascillo.github.io/cozze-slug/)** — run-and-gun barese in pre-alfa: giocabile, con meno bug della v0.3.
 - 🧠 **[AiSlop Game Studios](https://sciascillo.github.io/aislop-game-studios/)** — lo studio dietro i giochi: Bari Survivors, Cozze Slug, Akiba Brawlers e gli altri esperimenti fatti con l'AI.
