@@ -989,7 +989,7 @@
 
       <div class="stats-grid">
         <div class="stat-box">
-          <div class="stat-value">10</div>
+          <div class="stat-value">11</div>
           <div class="stat-label" data-i18n="statProjects">PROGETTI</div>
         </div>
         <div class="stat-box">
@@ -1220,7 +1220,7 @@
           isNixie: false
         },
         {
-          id: '05',
+          id: '11', category: 'tools', catLabel: { it: 'Tool & Bot · Player musicale', en: 'Tools & Bots · Music Player' }, badgeClass: 'badge-exp', status: { it: 'Strumento', en: 'Tool' }, title: { it: '🎧 Github Repo Music Player', en: '🎧 Github Repo Music Player' }, desc: { it: 'Player che scandisce le tue repository GitHub e riproduce online gli mp3 che contengono: 40 tracce da 4 repository, senza installare nulla.', en: 'A player that scans your GitHub repositories and streams the mp3 files inside them: 40 tracks from 4 repositories, nothing to install.' }, tags: ['GitHub API', 'MP3', 'Streaming'], primaryLabel: { it: 'Ascolta ora', en: 'Listen now' }, primaryUrl: 'https://sciascillo.github.io/github-repo-music-player/', secondaryLabel: { it: 'Codice', en: 'Code' }, secondaryUrl: 'https://github.com/sciascillo/github-repo-music-player', isNixie: false }, { id: '05',
           category: 'tools',
           badgeClass: 'badge-paused',
           title: { it: 'IMVU-Room-Bot', en: 'IMVU-Room-Bot' },
@@ -1348,7 +1348,7 @@
           '09': 'project-muse-token-widget.jpg',
           '10': 'project-akiba-brawlers-alpha.jpg'
         };
-        var file = BANNERS[project.id];
+        var file = BANNERS[project.id]; if (project.id === '11') return '<div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:72px;background:linear-gradient(135deg,#141724,#312e81)">🎧</div>';
         if (!file) return '';
         if (scope === 'sticky') {
           var SHOTS = {
