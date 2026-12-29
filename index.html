@@ -989,7 +989,7 @@
 
       <div class="stats-grid">
         <div class="stat-box">
-          <div class="stat-value">11</div>
+          <div class="stat-value">12</div>
           <div class="stat-label" data-i18n="statProjects">PROGETTI</div>
         </div>
         <div class="stat-box">
@@ -1253,9 +1253,27 @@
           primaryUrl: 'https://sciascillo.github.io/github-repo-music-player/',
           secondaryLabel: { it: 'Codice', en: 'Code' },
           secondaryUrl: 'https://github.com/sciascillo/github-repo-music-player',
-          isNixie: false
-        }
-      ];
+        isNixie: false
+      },
+      {
+        id: '12',
+        category: 'tools',
+        badgeClass: 'badge-exp',
+        title: { it: 'Brawlers Engine', en: 'Brawlers Engine' },
+        catLabel: { it: 'Tool & Bot · Motore di gioco', en: 'Tools & Bots · Game engine' },
+        status: { it: 'Open source', en: 'Open source' },
+        desc: {
+          it: "Motore open source per picchiaduro 2D in un singolo file HTML, senza texture né asset. Non è un gioco finito: è una base pulita e documentata in italiano e inglese, pensata per essere forkata e sviluppata da altri, anche con Muse. Licenza MIT.",
+          en: "Open-source 2D fighting-game engine in a single HTML file, with no textures and no assets. Not a finished game: a clean, documented base (English and Italian) meant to be forked and developed by others, including with Muse. MIT License."
+        },
+        tags: ['Open Source', 'Engine', 'JavaScript', 'Canvas', 'MIT'],
+        primaryLabel: { it: 'Prova la demo', en: 'Try the demo' },
+        primaryUrl: 'https://sciascillo.github.io/brawlers-engine/',
+        secondaryLabel: { it: 'Codice / Fork', en: 'Code / Fork' },
+        secondaryUrl: 'https://github.com/sciascillo/brawlers-engine',
+        isNixie: false
+      }
+    ];
 
       const UI_TEXT = {
         it: {
@@ -1364,7 +1382,8 @@
           '08': 'project-aislop-game-studios-v2.jpg',
           '09': 'project-muse-token-widget.jpg',
           '10': 'project-akiba-brawlers-alpha.jpg',   
-          '11': 'project-github-repo-music-player.jpg'
+          '11': 'project-github-repo-music-player.jpg',
+        '12': 'project-brawlers-engine.jpg'
         };
         var file = BANNERS[project.id];
         if (!file) return '';
