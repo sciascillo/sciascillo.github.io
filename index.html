@@ -989,7 +989,7 @@
 
       <div class="stats-grid">
         <div class="stat-box">
-          <div class="stat-value">10</div>
+          <div class="stat-value">11</div>
           <div class="stat-label" data-i18n="statProjects">PROGETTI</div>
         </div>
         <div class="stat-box">
@@ -1236,8 +1236,25 @@
           secondaryLabel: { it: 'Profilo bot', en: 'Bot profile' },
           secondaryUrl: 'https://it.imvu.com/next/av/TaeRoomBot/',
           isNixie: false
+        },
+        {
+          id: '11',
+          category: 'tools',
+          badgeClass: 'badge-exp',
+          title: { it: '🎧 Github Repo Music Player', en: '🎧 Github Repo Music Player' },
+          catLabel: { it: 'Tool & Bot · Player musicale', en: 'Tools & Bots · Music Player' },
+          status: { it: 'Strumento', en: 'Tool' },
+          desc: {
+            it: "Il player dei miei album: ascolta online le mie creazioni musicali di My Music, con copertine, scelta dell'album e barre che vanno a ritmo di musica.",
+            en: 'The player for my albums: stream my original music from My Music online, with album covers, album picker and bars that move to the music.'
+          },
+          tags: ['My Music', 'Album', 'Streaming'],
+          primaryLabel: { it: 'Ascolta ora', en: 'Listen now' },
+          primaryUrl: 'https://sciascillo.github.io/github-repo-music-player/',
+          secondaryLabel: { it: 'Codice', en: 'Code' },
+          secondaryUrl: 'https://github.com/sciascillo/github-repo-music-player',
+          isNixie: false
         }
-
       ];
 
       const UI_TEXT = {
@@ -1346,7 +1363,8 @@
           '07': 'project-muse-avatar-database.jpg',
           '08': 'project-aislop-game-studios-v2.jpg',
           '09': 'project-muse-token-widget.jpg',
-          '10': 'project-akiba-brawlers-alpha.jpg'
+          '10': 'project-akiba-brawlers-alpha.jpg',   
+          '11': 'project-github-repo-music-player.jpg'
         };
         var file = BANNERS[project.id];
         if (!file) return '';
