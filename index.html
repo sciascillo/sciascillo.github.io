@@ -1017,7 +1017,7 @@
 
       <div class="stats-grid">
         <div class="stat-box">
-          <div class="stat-value">13</div>
+          <div class="stat-value">14</div>
           <div class="stat-label" data-i18n="statProjects">PROGETTI</div>
         </div>
         <div class="stat-box">
@@ -1165,7 +1165,8 @@ const CONTAINERS = [
           title:{it:'IMVU-Room-Bot',en:'IMVU-Room-Bot'}, catLabel:{it:'Tool & Bot · Automazione',en:'Tools & Bots · Automation'},
           status:{it:'In pausa',en:'Paused'},
           desc:{it:'TaeRoomBot per IMVU: bot di stanza per musica, moderazione della chat e presenza in room. Prototipo in pausa, non ancora provato in stanza.',en:'TaeRoomBot for IMVU: room bot for music, chat moderation and room presence. Paused prototype, not yet tested live in a room.'},
-          tags:['Room Bot','Moderation','Prototype'], primaryLabel:{it:'Vedi il progetto',en:'View project'}, primaryUrl:'https://github.com/sciascillo/IMVU-Room-Bot', secondaryLabel:{it:'Profilo bot',en:'Bot profile'}, secondaryUrl:'https://it.imvu.com/next/av/TaeRoomBot/', isNixie:false }
+          tags:['Room Bot','Moderation','Prototype'], primaryLabel:{it:'Vedi il progetto',en:'View project'}, primaryUrl:'https://github.com/sciascillo/IMVU-Room-Bot', secondaryLabel:{it:'Profilo bot',en:'Bot profile'}, secondaryUrl:'https://it.imvu.com/next/av/TaeRoomBot/', isNixie:false },
+    { id:'14', category:'games', banner:'project-skytree-banner.jpg', shot:'project-skytree-banner.jpg', badgeClass:'badge-prealpha', title:{it:'Project Skytree',en:'Project Skytree'}, catLabel:{it:'Giochi · Beat\'em up',en:'Games · Beat\'em up'}, status:{it:'Pre-alpha · Non giocabile',en:'Pre-alpha · Not playable yet'}, desc:{it:'Beat\'em up a scorrimento in stile Scott Pilgrim: Sciascillo, Zechs e Bass partono da Bari, Italia, per arrivare fin sopra la Tokyo Skytree. In pre-alpha: non ancora giocabile.',en:'Side-scrolling beat\'em up in Scott Pilgrim style: Sciascillo, Zechs and Bass set out from Bari, Italy, to reach the top of the Tokyo Skytree. Pre-alpha: not playable yet.'}, tags:['Beat\'em up','Pre-alpha','Bari → Tokyo'], primaryLabel:{it:'Non giocabile',en:'Not playable yet'}, primaryUrl:null, secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/project-skytree', isNixie:false }
       ];
 
       const UI_TEXT = {
@@ -1303,7 +1304,7 @@ const CONTAINERS = [
               '<p class="ref-card-desc">' + project.desc[currentLang] + '</p>' +
               '<div class="tech-tags">' + tagsHtml + '</div>' +
               '<div class="action-row">' +
-                '<a href="' + project.primaryUrl + '" target="_blank" rel="noopener noreferrer" class="btn-action primary">▶ ' + project.primaryLabel[currentLang] + '</a>' +
+                (project.primaryUrl ? '<a href="' + project.primaryUrl + '" target="_blank" rel="noopener noreferrer" class="btn-action primary">▶ ' + project.primaryLabel[currentLang] + '</a>' : '<span class="btn-action primary" aria-disabled="true" style="opacity:.55;cursor:not-allowed">⛔ ' + project.primaryLabel[currentLang] + '</span>') +
                 '<a href="' + project.secondaryUrl + '" target="_blank" rel="noopener noreferrer" class="btn-action">' + project.secondaryLabel[currentLang] + '</a>' +
                 shiftBtn +
               '</div>' +
