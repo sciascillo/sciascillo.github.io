@@ -1058,6 +1058,24 @@
          =================================================================== */
       const PROJECTS = [
         {
+          id: '10',
+          category: 'games',
+          badgeClass: 'badge-playable',
+          title: { it: 'Akiba Brawlers', en: 'Akiba Brawlers' },
+          catLabel: { it: 'Picchiaduro 2D · Phaser 3', en: '2D Fighter · Phaser 3' },
+          status: { it: 'Giocabile', en: 'Playable' },
+          desc: {
+            it: 'Picchiaduro 2D in Phaser 3, giocabile nel browser: 6 lottatori e 4 stage animati con parallax tra i neon di Tokyo, special e super ad hoc.',
+            en: '2D fighting game in Phaser 3, playable in the browser: 6 fighters and 4 animated parallax stages across neon Tokyo, with bespoke specials and supers.'
+          },
+          tags: ['Phaser 3', '2D Fighter', '6 Fighters'],
+          primaryLabel: { it: 'Gioca ora', en: 'Play now' },
+          primaryUrl: 'https://sciascillo.github.io/akiba-brawlers-alpha/',
+          secondaryLabel: { it: 'Codice', en: 'Code' },
+          secondaryUrl: 'https://github.com/sciascillo/akiba-brawlers-alpha',
+          isNixie: false
+        },
+        {
           id: '03',
           category: 'games',
           badgeClass: 'badge-playable',
@@ -1072,25 +1090,7 @@
           primaryLabel: { it: 'Gioca ora', en: 'Play now' },
           primaryUrl: 'https://sciascillo.github.io/akiba-brawlers-classic/',
           secondaryLabel: { it: 'Codice', en: 'Code' },
-          secondaryUrl: 'https://github.com/sciascillo/akiba-brawlers',
-          isNixie: false
-        },
-        {
-          id: '10',
-          category: 'games',
-          badgeClass: 'badge-paused',
-          title: { it: 'Akiba Brawlers Alpha', en: 'Akiba Brawlers Alpha' },
-          catLabel: { it: 'Picchiaduro 2D · Phaser 3', en: '2D Fighter · Phaser 3' },
-          status: { it: 'Non giocabile - Pre-Alpha', en: 'Not playable - Pre-Alpha' },
-          desc: {
-            it: 'La versione Alpha di Akiba Brawlers Classic in Phaser 3, in lavorazione: stage Akihabara in video 3D e HUD nuovo. Per ora non giocabile.',
-            en: 'The Alpha version of Akiba Brawlers Classic in Phaser 3, work in progress: 3D video Akihabara stage and new HUD. Not playable yet.'
-          },
-          tags: ['Phaser 3', 'Picchiaduro', 'Pre-Alpha'],
-          primaryLabel: { it: 'Vedi il progetto', en: 'View project' },
-          primaryUrl: 'https://sciascillo.github.io/akiba-brawlers-alpha/',
-          secondaryLabel: { it: 'Codice', en: 'Code' },
-          secondaryUrl: 'https://github.com/sciascillo/akiba-brawlers-alpha',
+          secondaryUrl: 'https://github.com/sciascillo/akiba-brawlers-classic',
           isNixie: false
         },
         {
@@ -1137,8 +1137,8 @@
           catLabel: { it: 'Studio · Giochi AI', en: 'Studio · AI Games' },
           status: { it: 'Studio', en: 'Studio' },
           desc: {
-            it: "Lo studio dietro i giochi: Bari Survivors, Cozze Slug, Akiba Brawlers Classic e gli altri esperimenti. Giochi fatti con l'AI, senza vergogna e senza installazioni.",
-            en: 'The studio behind the games: Bari Survivors, Cozze Slug, Akiba Brawlers Classic and the other experiments. Games made with AI, shamelessly and with no installs.'
+            it: "Lo studio dietro i giochi: Bari Survivors, Cozze Slug, Akiba Brawlers, Akiba Brawlers Classic e gli altri esperimenti. Giochi fatti con l'AI, senza vergogna e senza installazioni.",
+            en: 'The studio behind the games: Bari Survivors, Cozze Slug, Akiba Brawlers, Akiba Brawlers Classic and the other experiments. Games made with AI, shamelessly and with no installs.'
           },
           tags: ['Generate', 'Ship', 'Repeat'],
           primaryLabel: { it: 'Visita lo studio', en: 'Visit the studio' },
@@ -1381,7 +1381,7 @@
           '07': 'project-muse-avatar-database.jpg',
           '08': 'project-aislop-game-studios-v2.jpg',
           '09': 'project-muse-token-widget.jpg',
-          '10': 'project-akiba-brawlers-alpha.jpg',   
+          '10': 'project-akiba-brawlers-v3.jpg',   
           '11': 'project-github-repo-music-player.jpg',
         '12': 'project-brawlers-engine.jpg'
         };
@@ -1396,7 +1396,7 @@
             '06': 'screenshot-misuratore.jpg',
             '07': 'screenshot-muse-avatar-database.jpg',
             '09': 'screenshot-muse-token-widget.jpg',
-            '10': 'screenshot-akiba-brawlers-alpha.jpg'
+            '10': 'screenshot-akiba-brawlers-v2.jpg'
           };
           if (SHOTS[project.id]) {
             return '<img class="ref-banner-img" src="assets/' + SHOTS[project.id] + '" alt="' + project.title[currentLang] + '" loading="lazy" onerror="this.onerror=null;this.src=\'assets/' + file + '\'">';
