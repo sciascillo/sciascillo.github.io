@@ -952,6 +952,7 @@
     .container-count{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--amber);border:1px solid rgba(245,158,11,.45);border-radius:999px;padding:2px 9px}
     .container-sub{font-size:.82rem;color:var(--text-dim)}
     .badge-music{color:#f9a8d4;background:rgba(236,72,153,.12);border-color:rgba(236,72,153,.35)}
+    .badge-demo{color:#34d399;background:rgba(18,176,124,.14);border-color:rgba(18,176,124,.45)}
     button.container-head{width:100%;text-align:left;cursor:pointer;color:inherit;font:inherit}
     button.container-head:hover{background:rgba(245,158,11,.06)}
     .container-chevron{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:1.1rem;color:var(--text-dim);transition:transform .22s ease,color .22s ease}
@@ -1150,16 +1151,21 @@ const CONTAINERS = [
           status:{it:'Open source',en:'Open source'},
           desc:{it:"Motore open source per picchiaduro 2D in un singolo file HTML, senza texture né asset. Non è un gioco finito: è una base pulita e documentata in italiano e inglese, pensata per essere forkata e sviluppata da altri, anche con Muse. Licenza MIT.",en:"Open-source 2D fighting-game engine in a single HTML file, with no textures and no assets. Not a finished game: a clean, documented base (English and Italian) meant to be forked and developed by others, including with Muse. MIT License."},
           tags:['Open Source','Engine','JavaScript','Canvas','MIT'], primaryLabel:{it:'Prova la demo',en:'Try the demo'}, primaryUrl:'https://sciascillo.github.io/brawlers-engine/', secondaryLabel:{it:'Codice / Fork',en:'Code / Fork'}, secondaryUrl:'https://github.com/sciascillo/brawlers-engine', isNixie:false },
-        { id:'11', category:'paused', banner:'project-imvu-live-music.jpg', shot:'screenshot-imvu-live-music.jpg', badgeClass:'badge-paused',
+        { id:'11', category:'tools', banner:'project-nutripath.jpg', shot:'screenshot-nutripath.jpg', badgeClass:'badge-demo',
+          title:{it:'NutriPath DEMO',en:'NutriPath DEMO'}, catLabel:{it:'Strumenti · Nutrizione clinica',en:'Tools · Clinical nutrition'},
+          status:{it:'DEMO · Strumento',en:'DEMO · Tool'},
+          desc:{it:'Piattaforma di coaching e clinica nutrizionale: cartelle cliente con autocompilazione da codice fiscale, piani alimentari con alternative, misurazioni corporee con grafici, agenda, report e fatture locali. Demo web senza login; versione installabile Windows con account.',en:'Nutrition coaching and clinical platform: client records with Italian tax-code autofill, meal plans with alternatives, body measurements with charts, calendar, reports and local invoices. Web demo with no login; installable Windows version with account.'},
+          tags:['Nutrizione','Piani alimentari','Misurazioni','DEMO'], primaryLabel:{it:'Prova la DEMO',en:'Try the DEMO'}, primaryUrl:'https://sciascillo.github.io/nutripath/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/nutripath', isNixie:false },
+        { id:'12', category:'paused', banner:'project-imvu-live-music.jpg', shot:'screenshot-imvu-live-music.jpg', badgeClass:'badge-paused',
           title:{it:'IMVU-Live-Music',en:'IMVU-Live-Music'}, catLabel:{it:'Tool & Bot · Console Audio',en:'Tools & Bots · Audio Console'},
           status:{it:'In pausa',en:'Paused'},
           desc:{it:'Console gratuita per portare la musica nelle stanze IMVU: coda YouTube, playlist Spotify di riferimento e script Lua con comandi in chat.',en:'Free console to bring music into IMVU rooms: YouTube queue, reference Spotify playlists and Lua script with chat commands.'},
           tags:['YouTube Queue','Lua Script','Spotify'], primaryLabel:{it:'Apri la console',en:'Open console'}, primaryUrl:'https://sciascillo.github.io/IMVU-Live-Music/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/IMVU-Live-Music', isNixie:false },
-        { id:'12', category:'paused', banner:'project-imvu-room-bot-v2.jpg', badgeClass:'badge-paused',
+        { id:'13', category:'paused', banner:'project-imvu-room-bot-v2.jpg', badgeClass:'badge-paused',
           title:{it:'IMVU-Room-Bot',en:'IMVU-Room-Bot'}, catLabel:{it:'Tool & Bot · Automazione',en:'Tools & Bots · Automation'},
           status:{it:'In pausa',en:'Paused'},
           desc:{it:'TaeRoomBot per IMVU: bot di stanza per musica, moderazione della chat e presenza in room. Prototipo in pausa, non ancora provato in stanza.',en:'TaeRoomBot for IMVU: room bot for music, chat moderation and room presence. Paused prototype, not yet tested live in a room.'},
-          tags:['Room Bot','Moderation','Prototype'], primaryLabel:{it:'Vedi il progetto',en:'View project'}, primaryUrl:'https://github.com/sciascillo/IMVU-Room-Bot', secondaryLabel:{it:'Profilo bot',en:'Bot profile'}, secondaryUrl:'https://it.imvu.com/next/av/TaeRoomBot/', isNixie:false }, { id:'13', category:'games', banner:'project-isekai-banner.jpg', badgeClass:'badge-playable', title:{it:'isekAI',en:'isekAI'}, catLabel:{it:'Giochi · JRPG',en:'Games · JRPG'}, status:{it:'Giocabile',en:'Playable'}, desc:{it:'JRPG ad Akihabara, Tokyo, nel 20XX: le AI sono uscite dal mondo digitale. Key deve rimandare indietro le SLOP malvagie e proteggere le AI buone, con Rin e Piko in squadra. Mappa modellata su dati OpenStreetMap reali, motore Phaser, audio Tone.js. AiSlop Studios.',en:'A JRPG set in Akihabara, Tokyo, in 20XX: AIs have escaped the digital world. Key must send the evil SLOP back and protect the good AIs, with Rin and Piko in the party. Map modelled on real OpenStreetMap data, Phaser engine, Tone.js audio. AiSlop Studios.'}, tags:['JRPG','Phaser','Tone.js','OpenStreetMap','Akihabara'], primaryLabel:{it:'Gioca ora',en:'Play now'}, primaryUrl:'https://sciascillo.github.io/isekai-the-game/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/isekai-the-game', isNixie:false }
+          tags:['Room Bot','Moderation','Prototype'], primaryLabel:{it:'Vedi il progetto',en:'View project'}, primaryUrl:'https://github.com/sciascillo/IMVU-Room-Bot', secondaryLabel:{it:'Profilo bot',en:'Bot profile'}, secondaryUrl:'https://it.imvu.com/next/av/TaeRoomBot/', isNixie:false }
       ];
 
       const UI_TEXT = {
