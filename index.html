@@ -1017,7 +1017,7 @@
 
       <div class="stats-grid">
         <div class="stat-box">
-          <div class="stat-value">13</div>
+          <div class="stat-value">11</div>
           <div class="stat-label" data-i18n="statProjects">PROGETTI</div>
         </div>
         <div class="stat-box">
@@ -1053,6 +1053,7 @@
         <button type="button" class="filter-pill" data-filter="games" data-i18n="filterGames">Giochi</button>
         <button type="button" class="filter-pill" data-filter="music" data-i18n="filterMusic">Musica</button>
         <button type="button" class="filter-pill" data-filter="muse" data-i18n="filterMuse">Muse</button>
+        <button type="button" class="filter-pill" data-filter="fun" data-i18n="filterFun">Fun</button>
         <button type="button" class="filter-pill" data-filter="tools" data-i18n="filterTools">Strumenti &amp; studio</button>
         <button type="button" class="filter-pill" data-filter="paused" data-i18n="filterPaused">In pausa</button>
       </div>
@@ -1097,7 +1098,8 @@ const CONTAINERS = [
         { key:'games',  title:{it:'Giochi',en:'Games'}, sub:{it:'Picchiaduro e arcade baresi, giocabili nel browser',en:'Fighters and Bari arcade games, playable in the browser'} },
         { key:'music',  title:{it:'Musica',en:'Music'}, sub:{it:'Album, colonne sonore e player',en:'Albums, soundtracks and player'} },
         { key:'muse',   title:{it:'Muse',en:'Muse'}, sub:{it:'Avatar, widget e strumenti per Muse',en:'Avatars, widgets and tools for Muse'} },
-        { key:'tools',  title:{it:'Strumenti & studio',en:'Tools & studio'}, sub:{it:'Lo studio, il motore e gli esperimenti',en:'The studio, the engine and the experiments'} },
+        { key:'fun',    title:{it:'Fun',en:'Fun'}, sub:{it:'Cose divertenti e senza senso, da provare',en:'Silly, fun things to try'} },
+        { key:'tools', title:{it:'Strumenti & studio',en:'Tools & studio'}, sub:{it:'Lo studio, il motore e gli esperimenti',en:'The studio, the engine and the experiments'} },
         { key:'paused', title:{it:'In pausa',en:'Paused'}, sub:{it:'Prototipi fermi, per ora',en:'Paused prototypes, for now'} }
       ];
       const PROJECTS = [
@@ -1106,7 +1108,7 @@ const CONTAINERS = [
           status:{it:'Giocabile',en:'Playable'},
           desc:{it:'Picchiaduro 2D in Phaser 3, giocabile nel browser: 6 lottatori e 4 stage animati con parallax tra i neon di Tokyo, special e super ad hoc.',en:'2D fighting game in Phaser 3, playable in the browser: 6 fighters and 4 animated parallax stages across neon Tokyo, with bespoke specials and supers.'},
           tags:['Phaser 3','2D Fighter','6 Fighters'], primaryLabel:{it:'Gioca ora',en:'Play now'}, primaryUrl:'https://sciascillo.github.io/akiba-brawlers/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/akiba-brawlers', isNixie:false },
-        { id:'02', category:'games', banner:'project-akiba-brawlers-classic.jpg', shot:'screenshot-akiba-brawlers.jpg', badgeClass:'badge-playable',
+        { id:'02', category:'games', banner:'project-akiba-brawlers-classic.jpg', shot:'project-akiba-brawlers-classic.jpg', badgeClass:'badge-playable',
           title:{it:'Akiba Brawlers Classic',en:'Akiba Brawlers Classic'}, catLabel:{it:'Giochi · Picchiaduro 2D',en:'Games · 2D Fighter'},
           status:{it:'Giocabile',en:'Playable'},
           desc:{it:'Picchiaduro 2D con 5 lottatori e 7 stage tra Tokyo e Osaka, da Akihabara a Odaiba col Gundam che si trasforma. Arcade, VS CPU, 2 giocatori e CPU VS CPU.',en:'2D fighter with 5 characters and 7 stages across Tokyo and Osaka, from Akihabara to Odaiba with a transforming Gundam. Arcade, VS CPU, 2P and CPU VS CPU.'},
@@ -1126,26 +1128,22 @@ const CONTAINERS = [
           status:{it:'Strumento',en:'Tool'},
           desc:{it:'Widget per controllare la percentuale di utilizzo dei token gratuiti del tuo Muse: barra animata, percentuale rimasta e conto alla rovescia al reset. Installabile nel proprio Muse con un click.',en:'Widget to check your Muse free-token usage percentage: animated bar, remaining percentage and reset countdown. Installable into your own Muse with one click.'},
           tags:['Muse','Token','Widget'], primaryLabel:{it:'Installa il widget',en:'Install the widget'}, primaryUrl:'https://sciascillo.github.io/muse-token-widget/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/muse-token-widget', isNixie:false },
-        { id:'06', category:'tools', banner:'project-aislop-game-studios-v2.jpg', badgeClass:'badge-studio',
-          title:{it:'AiSlop Game Studios',en:'AiSlop Game Studios'}, catLabel:{it:'Studio · Giochi AI',en:'Studio · AI Games'},
+        { id:'06', category:'fun', banner:'project-aislop-game-studios-v2.jpg', badgeClass:'badge-studio',
+          title:{it:'AiSlop Game Studios',en:'AiSlop Game Studios'}, catLabel:{it:'Fun · Giochi AI',en:'Fun · AI Games'},
           status:{it:'Studio',en:'Studio'},
           desc:{it:"Lo studio dietro i giochi: Bari Survivors, Cozze Slug, Akiba Brawlers, Akiba Brawlers Classic e gli altri esperimenti. Giochi fatti con l'AI, senza vergogna e senza installazioni.",en:'The studio behind the games: Bari Survivors, Cozze Slug, Akiba Brawlers, Akiba Brawlers Classic and the other experiments. Games made with AI, shamelessly and with no installs.'},
           tags:['Generate','Ship','Repeat'], primaryLabel:{it:'Visita lo studio',en:'Visit the studio'}, primaryUrl:'https://aislopgamestudios.github.io/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/AiSlopGameStudios/AiSlopGameStudios.github.io', isNixie:false },
-        { id:'07', category:'tools', banner:'project-misuratore.jpg', shot:'screenshot-misuratore.jpg', badgeClass:'badge-exp',
-          title:{it:'Misuratore di divergenza',en:'Divergence Meter'}, catLabel:{it:'Tool & Bot · Esperimento',en:'Tools & Bots · Experiment'},
+        { id:'07', category:'fun', banner:'project-misuratore.jpg', shot:'screenshot-misuratore.jpg', badgeClass:'badge-exp',
+          title:{it:'Misuratore di divergenza',en:'Divergence Meter'}, catLabel:{it:'Fun · Esperimento',en:'Fun · Experiment'},
           status:{it:'Esperimento',en:'Experiment'},
           desc:{it:'Misuratore di divergenza in stile Steins;Gate, con Amadeus. Per chi vuole sapere in quale linea temporale si trova.',en:'Steins;Gate-style divergence meter featuring Amadeus. For anyone who wants to know which worldline they are currently on.'},
           tags:['Nixie Tubes','Steins;Gate','Amadeus'], primaryLabel:{it:'Prova ora',en:'Try now'}, primaryUrl:'https://sciascillo.github.io/Misuratore-di-divergenza-/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/Misuratore-di-divergenza-', isNixie:true },
+        { id:'13', category:'fun', banner:'project-my-jar-generator.jpg', shot:'project-my-jar-generator.jpg', badgeClass:'badge-exp', title:{it:'My Jar Generator',en:'My Jar Generator'}, catLabel:{it:'Fun · Generatore',en:'Fun · Generator'}, status:{it:'Online',en:'Online'}, desc:{it:'Generatore interattivo di vasetti: crea la tua bacheca, riempi i vasetti ed esporta immagini e video da condividere.',en:'Interactive jar generator: design your board, fill the jars and export images and videos to share.'}, tags:['Jars','Generator','Export'], primaryLabel:{it:'Prova ora',en:'Try now'}, primaryUrl:'https://sciascillo.github.io/my-jar-generator/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/my-jar-generator' },
         { id:'08', category:'tools', banner:'project-brawlers-engine.jpg', badgeClass:'badge-exp',
           title:{it:'Brawlers Engine',en:'Brawlers Engine'}, catLabel:{it:'Tool & Bot · Motore di gioco',en:'Tools & Bots · Game engine'},
           status:{it:'Open source',en:'Open source'},
           desc:{it:"Motore open source per picchiaduro 2D in un singolo file HTML, senza texture né asset. Non è un gioco finito: è una base pulita e documentata in italiano e inglese, pensata per essere forkata e sviluppata da altri, anche con Muse. Licenza MIT.",en:"Open-source 2D fighting-game engine in a single HTML file, with no textures and no assets. Not a finished game: a clean, documented base (English and Italian) meant to be forked and developed by others, including with Muse. MIT License."},
           tags:['Open Source','Engine','JavaScript','Canvas','MIT'], primaryLabel:{it:'Prova la demo',en:'Try the demo'}, primaryUrl:'https://sciascillo.github.io/brawlers-engine/', secondaryLabel:{it:'Codice / Fork',en:'Code / Fork'}, secondaryUrl:'https://github.com/sciascillo/brawlers-engine', isNixie:false },
-        { id:'09', category:'tools', banner:'project-nutripath.jpg', shot:'screenshot-nutripath.jpg', badgeClass:'badge-demo',
-          title:{it:'NutriPath DEMO',en:'NutriPath DEMO'}, catLabel:{it:'Strumenti · Nutrizione clinica',en:'Tools · Clinical nutrition'},
-          status:{it:'DEMO · Strumento',en:'DEMO · Tool'},
-          desc:{it:'Piattaforma di coaching e clinica nutrizionale: cartelle cliente con autocompilazione da codice fiscale, piani alimentari con alternative, misurazioni corporee con grafici, agenda, report e fatture locali. Demo web senza login; versione installabile Windows con account.',en:'Nutrition coaching and clinical platform: client records with Italian tax-code autofill, meal plans with alternatives, body measurements with charts, calendar, reports and local invoices. Web demo with no login; installable Windows version with account.'},
-          tags:['Nutrizione','Piani alimentari','Misurazioni','DEMO'], primaryLabel:{it:'Prova la DEMO',en:'Try the DEMO'}, primaryUrl:'https://thryviasolutions.github.io/nutripath/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/ThryviaSolutions/nutripath', isNixie:false },
         { id:'10', category:'paused', banner:'project-imvu-live-music.jpg', shot:'screenshot-imvu-live-music.jpg', badgeClass:'badge-paused',
           title:{it:'IMVU-Live-Music',en:'IMVU-Live-Music'}, catLabel:{it:'Tool & Bot · Console Audio',en:'Tools & Bots · Audio Console'},
           status:{it:'In pausa',en:'Paused'},
@@ -1156,7 +1154,6 @@ const CONTAINERS = [
           status:{it:'In pausa',en:'Paused'},
           desc:{it:'TaeRoomBot per IMVU: bot di stanza per musica, moderazione della chat e presenza in room. Prototipo in pausa, non ancora provato in stanza.',en:'TaeRoomBot for IMVU: room bot for music, chat moderation and room presence. Paused prototype, not yet tested live in a room.'},
           tags:['Room Bot','Moderation','Prototype'], primaryLabel:{it:'Vedi il progetto',en:'View project'}, primaryUrl:'https://github.com/sciascillo/IMVU-Room-Bot', secondaryLabel:{it:'Profilo bot',en:'Bot profile'}, secondaryUrl:'https://it.imvu.com/next/av/TaeRoomBot/', isNixie:false },
-    { id:'12', category:'games', banner:'project-skytree-banner.jpg', shot:'project-skytree-banner.jpg', badgeClass:'badge-prealpha', title:{it:'Project Skytree',en:'Project Skytree'}, catLabel:{it:'Giochi · Beat\'em up',en:'Games · Beat\'em up'}, status:{it:'Pre-alpha · Non giocabile',en:'Pre-alpha · Not playable yet'}, desc:{it:'Beat\'em up a scorrimento in stile Scott Pilgrim: Sciascillo, Zechs e Bass partono da Bari, Italia, per arrivare fin sopra la Tokyo Skytree. In pre-alpha: non ancora giocabile.',en:'Side-scrolling beat\'em up in Scott Pilgrim style: Sciascillo, Zechs and Bass set out from Bari, Italy, to reach the top of the Tokyo Skytree. Pre-alpha: not playable yet.'}, tags:['Beat\'em up','Pre-alpha','Bari → Tokyo'], primaryLabel:{it:'Non giocabile',en:'Not playable yet'}, primaryUrl:null, secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/project-skytree', isNixie:false }, { id:'13', category:'tools', banner:'project-my-jar-generator.png', shot:'project-my-jar-generator.png', badgeClass:'badge-playable', title:{it:'My Jar Generator',en:'My Jar Generator'}, catLabel:{it:'Strumenti · Web app',en:'Tools · Web app'}, status:{it:'Online · Giocabile',en:'Online · Playable'}, desc:{it:'Generatore di barattoli da provare direttamente nel browser.',en:'A jar generator you can try right in your browser.'}, tags:['Web app','Jar','Generator'], primaryLabel:{it:'Prova ora',en:'Try now'}, primaryUrl:'https://sciascillo.github.io/my-jar-generator/', secondaryLabel:{it:'Codice',en:'Code'}, secondaryUrl:'https://github.com/sciascillo/my-jar-generator', isNixie:false }
       ];
 
       const UI_TEXT = {
@@ -1171,7 +1168,7 @@ const CONTAINERS = [
           filterAll: 'Tutti',
           filterGames: 'Giochi',
           filterMusic: 'Musica',
-          filterMuse: 'Muse',
+          filterMuse: 'Muse',        filterFun: 'Fun',
           filterTools: 'Strumenti & studio',
           filterPaused: 'In pausa',
           shiftBtn: '↻ Cambia linea',
@@ -1189,7 +1186,7 @@ const CONTAINERS = [
           filterAll: 'All',
           filterGames: 'Games',
           filterMusic: 'Music',
-          filterMuse: 'Muse',
+          filterMuse: 'Muse',        filterFun: 'Fun',
           filterTools: 'Tools & studio',
           filterPaused: 'Paused',
           shiftBtn: '↻ Shift timeline',

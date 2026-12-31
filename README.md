@@ -6,16 +6,15 @@ Homepage personale di [sciascillo](https://github.com/sciascillo): giochi e stru
 
 ## Progetti / Projects
 
-- 🥊 **[Akiba Brawlers](https://sciascillo.github.io/akiba-brawlers-alpha/)** — picchiaduro 2D Phaser 3 giocabile: 6 lottatori e 4 stage.
+- 🥊 **[Akiba Brawlers](https://sciascillo.github.io/akiba-brawlers/)** — picchiaduro 2D Phaser 3 giocabile: 6 lottatori e 4 stage.
 - 🥊 **[Akiba Brawlers Classic](https://sciascillo.github.io/akiba-brawlers-classic/)** — picchiaduro 2D con 5 lottatori e 7 stage tra Tokyo e Osaka.
-- 🗼 **[Project Skytree](https://github.com/sciascillo/project-skytree)** — beat'em up a scorrimento, pre-alpha non giocabile.
 - 🎧 **[Github Repo Music Player](https://sciascillo.github.io/github-repo-music-player/)** — player degli album di My Music.
-- 🧠 **[AiSlop Game Studios](https://aislopgamestudios.github.io/)** — lo studio dietro Bari Survivors, Cozze Slug e gli altri esperimenti fatti con l'AI.
+- 🧠 **[AiSlop Game Studios](https://aislopgamestudios.github.io/)** — lo studio dietro Bari Survivors, Cozze Slug e gli altri esperimenti fatti con l'AI. (Fun)
 - **[Muse Avatar Database](https://sciascillo.github.io/muse-avatar-database/)** — avatar Muse scaricabili.
-- 🌀 **[Misuratore di divergenza](https://sciascillo.github.io/Misuratore-di-divergenza-/)** — in stile Steins;Gate, con Amadeus.
+- 🌀 **[Misuratore di divergenza](https://sciascillo.github.io/Misuratore-di-divergenza-/)** — in stile Steins;Gate, con Amadeus. (Fun)
+- 🫙 **[My Jar Generator](https://sciascillo.github.io/my-jar-generator/)** — generatore interattivo di vasetti da esportare e condividere. (Fun)
 - 💊 **[Muse Token Widget](https://sciascillo.github.io/muse-token-widget/)** — percentuale token gratuiti Muse.
-- **[Brawlers Engine](https://sciascillo.github.io/brawlers-engine/)** — motore open source per picchiaduro 2D.
-- **[NutriPath DEMO](https://thryviasolutions.github.io/nutripath/)** — piattaforma nutrizione clinica, demo web senza login.
+- **[Brawlers Engine](https://sciascillo.github.io/brawlers-engine/)** — motore open source per picchiaduro 2D. (Strumenti e Studio)
 - 🎵 **[IMVU-Live-Music](https://sciascillo.github.io/IMVU-Live-Music/)** — console musica stanze IMVU (in pausa).
 - 💊 **[IMVU-Room-Bot](https://github.com/sciascillo/IMVU-Room-Bot)** — bot stanza IMVU (prototipo in pausa).
 
