@@ -24,7 +24,7 @@ jobs:
             ['https://sciascillo.github.io/Misuratore-di-divergenza-/', 'assets/screenshot-misuratore.jpg', 6000],
             ['https://sciascillo.github.io/muse-token-widget/', 'assets/screenshot-muse-token-widget.jpg', 6000],
             ['https://sciascillo.github.io/IMVU-Live-Music/', 'assets/screenshot-imvu-live-music.jpg', 6000],
-            ['https://sciascillo.github.io/nutripath/', 'assets/screenshot-nutripath.jpg', 6000],
+            ['https://thryviasolutions.github.io/nutripath/', 'assets/screenshot-nutripath.jpg', 6000],
           ];
           const browser = await puppeteer.launch({
             executablePath: '/usr/bin/google-chrome',
