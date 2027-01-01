@@ -14,6 +14,7 @@ Homepage personale di [sciascillo](https://github.com/sciascillo): giochi e stru
 - 🌀 **[Misuratore di divergenza](https://sciascillo.github.io/Misuratore-di-divergenza-/)** — in stile Steins;Gate, con Amadeus. (Fun)
 - 🫙 **[My Jar Generator](https://sciascillo.github.io/my-jar-generator/)** — generatore interattivo di vasetti da esportare e condividere. (Fun)
 - 💊 **[Muse Token Widget](https://sciascillo.github.io/muse-token-widget/)** — percentuale token gratuiti Muse.
+- 🧳 **[SciasciSuite](https://github.com/sciascillo/SciasciSuite)** — suite Windows per installare, aggiornare e disinstallare con un click le app di sciascillo, con player musicale integrato. (Strumenti e Studio)
 - **[Brawlers Engine](https://sciascillo.github.io/brawlers-engine/)** — motore open source per picchiaduro 2D. (Strumenti e Studio)
 - 🎵 **[IMVU-Live-Music](https://sciascillo.github.io/IMVU-Live-Music/)** — console musica stanze IMVU (in pausa).
 - 💊 **[IMVU-Room-Bot](https://github.com/sciascillo/IMVU-Room-Bot)** — bot stanza IMVU (prototipo in pausa).
